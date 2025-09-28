@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+  }
+  body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+  justify-content: center;
+    padding: 10px;
+    background: linear-gradient(135deg, #71b7e6, #9b59b6);
+  }
+  .container{
+    width: 90%;
+    margin: 0 auto;
+  }
+  .main{
+   width: 600px;
+   height: 450px;
+   background: rgba(255, 255, 255, 0.2);
+   border-radius: 15px; 
+   box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1); 
+   backdrop-filter: blur(10px);
+   border: 1px solid rgba(255, 255, 255, 0.3); 
+ 
+   
+  }
+ .main h2{
+    text-align: center;
+    margin:10px 0;
+    color: #273b47;
+ }
+ /* .form-main{
+    display: flex;
+   
+ } */
+ .right-left{
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    
+ }
+ .right-left label{
+    color: #E6F0FA;
+    font-size: 20px;
+    
+ }
+.right-left input{
+    width: 250px;
+    height: 33px;
+    border-radius: 7px;
+    border: none;
+    margin: 10px 0;
+}
+.left{
+    margin-right: 25px;
+}
+.right-left h2{
+    display: flex;
+}
+.gender h3{
+    color: #273b47;
+    margin: 10px 0;
+}
+.gender label{
+    color: #E6F0FA;
+    font-size: 20px;
+    margin-right: 70px;
+}
+.gender input{
+    margin-right: 10px;
+    margin-bottom: 40px;
+}
+
+.btns{
+    display: flex;
+   
+}
+.reg{
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(135deg, #71b7e6, #9b59b6);
+    width: 40%;
+    height: 40px;
+    text-transform: uppercase;
+    font-family: sans-serif;
+    transition: ease 0.9s;
+    
+}
+.mar{
+    margin-right: 90px;
+}
+.reg:hover{
+    background: linear-gradient(135deg, #9b59b6,  #71b7e6);
+    ;
+}
